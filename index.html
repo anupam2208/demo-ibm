@@ -1,0 +1,26 @@
+<html>
+<body>
+
+<h1>My Website</h1>
+
+<script>
+  window.wxOConfiguration = {
+    orchestrationID: "20260220-1357-2234-60a0-78785c4ea21e_20260220-1728-0374-9023-26a979cb521d",
+    hostURL: "https://ap-south-1.dl.watson-orchestrate.ibm.com",
+    rootElementID: "root",
+    chatOptions: {
+        agentId: "e8539191-4a6d-465a-8466-45d8ad8835d9", 
+    }
+  };
+  setTimeout(function () {
+    const script = document.createElement('script');
+    script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+    script.addEventListener('load', function () {
+        wxoLoader.init();
+    });
+    document.head.appendChild(script);
+  }, 0);                     
+</script>
+
+</body>
+</html>
